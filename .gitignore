@@ -1,0 +1,8 @@
+# Ignore environment files
+.env
+RNApp/backend/.env
+
+# Ignore node modules and logs
+node_modules/
+*.log
+
